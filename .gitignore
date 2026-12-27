@@ -1,0 +1,13 @@
+# Python virtual environment and cache
+venv/
+__pycache__/
+*.py[cod]
+
+# Local secrets and MySQL configuration
+config.py
+make_admin.py
+.streamlit/secrets.toml
+.env
+
+# Student uploaded assignment files
+uploads/
